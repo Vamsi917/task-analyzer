@@ -1,0 +1,8 @@
+[build]
+  command = ""
+  publish = "task-analyzer/frontend"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
